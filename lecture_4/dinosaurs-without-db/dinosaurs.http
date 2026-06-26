@@ -1,0 +1,30 @@
+http://localhost:3000/dinosaurs
+###
+http://localhost:3000/dinosaurs/1
+###
+http://localhost:3000/dinosaurs/3
+###
+
+POST http://localhost:3000/dinosaurs
+Content-Type: application/json
+
+{
+    "name": "Triceratops",
+    "description" : "Triceratops (neboli „třírohá tvář“) …",
+    "period": "křída",
+    "wikipediaAddress": "https://cs.wikipedia.org/wiki/Triceratops"
+}
+###
+
+PUT http://localhost:3000/dinosaurs/1
+Content-Type: application/json
+
+{
+    "name": "Tyrannosaurus",
+    "description": "Tyrannosaurus …",
+    "period": "křída",
+    "wikipediaAddress": "https://en.wikipedia.org/wiki/Tyrannosaurus"
+}
+###
+
+DELETE http://localhost:3000/dinosaurs/6
